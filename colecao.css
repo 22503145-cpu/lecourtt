@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  font-family: 'Work Sans', sans-serif;
+  background-color: #F4EFE6;
+  color: #2A2117;
+}
+
+h1, h2, h3 {
+  font-family: 'Fraunces', serif;
+  color: #3B2A1E;
+}
+
+/* cabeçalho */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #E6D8C3;
+}
+
+.logo {
+  font-family: 'Fraunces', serif;
+  font-weight: 900;
+  font-size: 22px;
+  color: #3B2A1E;
+  letter-spacing: 2px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #3B2A1E;
+  font-weight: 500;
+}
+
+.menu a:hover {
+  color: #7B5B43;
+}
+
+/* hero */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #FBF8F2;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+.logo img { width: 50px;
+   position: absolute;
+    margin-top: -30px;
+     margin-left: 50px; }
+.hero p {
+  font-size: 18px;
+  color: #6E4E37;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* seção com o grid */
+.secao {
+  padding: 50px 40px;
+}
+
+/* grid de produtos */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background-color: #FBF8F2;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(59, 42, 30, 0.25);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 4px;
+  transition: opacity 0.3s;
+}
+
+.card:hover img {
+  opacity: 0.85;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin: 15px 0 5px 0;
+}
+
+.card p {
+  color: #7B5B43;
+  font-weight: 600;
+}
+
+/* rodapé */
+footer {
+  background-color: #1A1510;
+  color: #E6D8C3;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer p {
+  margin: 6px 0;
+  font-size: 14px;
+}
